@@ -1,0 +1,25 @@
+LIVRE D'OR : mise en route (environ 10 minutes, gratuit)
+
+1. Allez sur https://sheets.google.com et créez un tableur vide, nommé "Livre d'or Salomon & Immaculée".
+2. Menu Extensions > Apps Script. Supprimez le code affiché, collez tout le contenu du fichier
+   livre-or-google-script.gs, puis cliquez sur l'icône d'enregistrement.
+3. Cliquez sur Déployer > Nouveau déploiement > icône roue dentée > Application Web.
+   - Exécuter en tant que : Moi
+   - Qui a accès : Tout le monde
+   Cliquez sur Déployer, puis autorisez l'accès (Paramètres avancés > Accéder au projet).
+4. Copiez l'URL de l'application Web (elle se termine par /exec).
+5. Ouvrez index.html avec un éditeur de texte, cherchez la ligne :  var VOEUX_URL='';
+   et collez l'URL entre les guillemets :  var VOEUX_URL='https://script.google.com/macros/s/.../exec';
+   (Ou envoyez-moi l'URL et je la mets dans le site.)
+6. Mettez le site en ligne sur votre hébergement (par exemple Netlify Drop : glisser le dossier du site).
+
+Fonctionnement
+- Les invités écrivent leur nom et leur vœu : chaque vœu devient une ligne dans l'onglet "Voeux" du tableur.
+- Les mariés ouvrent "Espace des mariés" en bas du site, tapent "Salomon et Immaculée" et lisent tous les vœux.
+- Le tableur appartient à votre compte Google : vous pouvez aussi lire, trier ou supprimer les vœux directement dedans.
+
+Important
+- Le livre d'or fonctionne uniquement quand le site est hébergé à son adresse définitive avec l'URL collée à l'étape 5.
+  Il ne fonctionne pas depuis le lien claude.ai, où le formulaire affiche "Le livre d'or ouvrira très bientôt".
+- Le nom des mariés sert de verrou simple : toute personne qui le connaît peut lire les vœux.
+- Si vous modifiez le script plus tard : Déployer > Gérer les déploiements > Modifier > Nouvelle version.

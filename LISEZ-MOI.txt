@@ -1,0 +1,23 @@
+Site de mariage Salomon & Immaculée
+Site créé par Mike Kabela
+
+SITE
+- Ouvrir index.html dans un navigateur. Garder le dossier assets à côté.
+- Textes : modifier index.html. Photos : remplacer le fichier du même nom dans assets.
+
+INVITATIONS PERSONNELLES (dossier invitations-qr)
+- Un dossier par table, une carte PNG par invitation (nom + QR code unique).
+- invitations.csv : liste complète (invité, table, famille, code, lien personnel). S'ouvre dans Excel.
+- Chaque QR code ouvre : https://claude.ai/artifact/Q3rF3KZVZzKUgbtLramCDT#<code>
+  Si le site change d'adresse, les QR codes devront être régénérés.
+- Pour que les invités puissent ouvrir le lien, le site doit être partagé (bouton Partager de la page publiée).
+
+LIVRE D'OR
+- Le formulaire de confirmation de présence est remplacé par un livre d'or. Voir livre-or/GUIDE-LIVRE-OR.txt pour l'activer.
+
+
+MUSIQUE
+- assets/ewumela.mp3 joue en boucle sur le site (bouton lecture/pause en bas de l'écran).
+- Les navigateurs bloquent souvent le son automatique : dans ce cas la musique démarre au premier toucher.
+
+MISE A JOUR : cérémonie religieuse confirmée à 13h30 le 8 janvier.
