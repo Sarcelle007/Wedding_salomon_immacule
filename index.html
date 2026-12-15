@@ -344,7 +344,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     <div class="espace">
       <button class="lnk" id="mopen" type="button">Espace des mariés</button>
       <div id="mbox" hidden>
-        <label>Votre nom complet<input id="mnom" autocomplete="off"></label>
+        <label>Code des mariés<input id="mnom" type="password" inputmode="numeric" autocomplete="off"></label>
         <button class="btn" id="mgo" type="button" style="justify-self:center;margin-top:2px">Lire les vœux</button>
         <div id="mst" role="status" class="note" style="margin:0;text-align:center"></div>
         <div id="mlist"></div>
@@ -430,14 +430,14 @@ var au=document.getElementById('aud'),mus=document.getElementById('mus'),mlab=do
   document.getElementById('again').addEventListener('click',function(){vok.style.display='none';vf.classList.add('open')});
   var mbox=document.getElementById('mbox'),mst=document.getElementById('mst'),mlist=document.getElementById('mlist');
   document.getElementById('mopen').addEventListener('click',function(){mbox.hidden=!mbox.hidden;if(!mbox.hidden)document.getElementById('mnom').focus()});
-  function lire(){var n=document.getElementById('mnom').value.trim();mlist.textContent='';
-    if(!isCouple(n)){mst.textContent='Entrez le nom complet des mariés pour lire les vœux.';return}
+  function lire(){var cd=document.getElementById('mnom').value.trim();mlist.textContent='';
+    if(!cd){mst.textContent='Entrez le code des mariés pour lire les vœux.';return}
     if(!VOEUX_ON){mst.textContent='Le livre d’or n’est pas encore ouvert. Les vœux apparaîtront ici dès son ouverture.';return}
     mst.textContent='Chargement…';
-    fetch(SUPA_URL+'/rest/v1/rpc/lire_voeux',{method:'POST',headers:sbH(),body:JSON.stringify({p_nom:n})}).then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})}).then(function(x){
-      if(!x.ok){mst.textContent=(x.d&&x.d.message==='nom_incorrect')?'Nom incorrect.':'Lecture impossible pour le moment. Réessayez.';return}
-      var L=x.d||[];mst.textContent=L.length?L.length+(L.length>1?' vœux reçus':' vœu reçu'):'Aucun vœu pour le moment.';
-      L.forEach(function(v){var c=el('div','vx'),d=new Date(v.created_at).toLocaleString('fr-FR',{timeZone:'Africa/Lubumbashi',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});c.appendChild(el('small','',d));c.appendChild(el('b','',v.nom));c.appendChild(el('p','',v.message));mlist.appendChild(c)})
+    fetch(SUPA_URL+'/rest/v1/rpc/lire_voeux_code',{method:'POST',headers:sbH(),body:JSON.stringify({p_code:cd})}).then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})}).then(function(x){
+      if(!x.ok){mst.textContent=(x.d&&x.d.message==='code_incorrect')?'Code incorrect.':'Lecture impossible pour le moment. Réessayez.';return}
+      var L=Array.isArray(x.d)?x.d:[];mst.textContent=L.length?L.length+(L.length>1?' vœux reçus':' vœu reçu'):'Aucun vœu pour le moment.';
+      L.forEach(function(v){var c=el('div','vx'),dt=new Date(v.created_at),d=isNaN(dt.getTime())?'':dt.toLocaleString('fr-FR',{timeZone:'Africa/Lubumbashi',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});c.appendChild(el('small','',d));c.appendChild(el('b','',v.nom||''));c.appendChild(el('p','',v.message||''));mlist.appendChild(c)})
     }).catch(function(){mst.textContent='Lecture impossible pour le moment. Réessayez.'})}
   document.getElementById('mgo').addEventListener('click',lire);
   document.getElementById('mnom').addEventListener('keydown',function(e){if(e.key==='Enter')lire()});
