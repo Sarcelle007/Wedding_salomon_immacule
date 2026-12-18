@@ -28,16 +28,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{--cream:#f3eee6;--ink:#5c5b4b;--muted:#8a8672;--sage:#7d8461;--blue:#dce3e8;
---hero:url(assets/officiel-accueil.jpg);--palm:url(assets/officiel-1.jpg);--ring:url(assets/officiel-2.jpg);--kiss:url(assets/officiel-3.jpg);--v1:url(assets/salle-table-maries.jpg);--v2:url(assets/salle-tables.jpg);--v3:url(assets/salle-nuit.jpg);--v4:url(assets/salle-jardin.jpg);--love:url(assets/officiel-4.jpg);--carte:url(assets/officiel-5.jpg);--rose:url(assets/roses.webp);--line:url(assets/couple-trait.webp);--rings:url(assets/alliances.webp);
+--palm:url(assets/officiel-1.jpg);--ring:url(assets/officiel-2.jpg);--kiss:url(assets/officiel-3.jpg);--v1:url(assets/salle-table-maries.jpg);--v2:url(assets/salle-tables.jpg);--v3:url(assets/salle-nuit.jpg);--v4:url(assets/salle-jardin.jpg);--love:url(assets/officiel-4.jpg);--hero:url(assets/officiel-accueil.jpg);--h2:url(assets/officiel-6.jpg);--carte:url(assets/officiel-5.jpg);--h7:url(assets/officiel-7.jpg);--qr:url(assets/qr-site.png);--rose:url(assets/roses.webp);--line:url(assets/couple-trait.webp);--rings:url(assets/alliances.webp);
 --tear:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 161 14' preserveAspectRatio='none'%3E%3Cpath d='M0 14V7l8-2 7 3 9-4 9 3 8-4 11 3 8-2 11 4 9-3 9 2 9-4 9 3 10-2 9 4 9-3 9 2 9-3 8 2V14z' fill='%23f3eee6'/%3E%3C/svg%3E");
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+box-sizing:border-box;padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;overflow-x:clip;background:#15180f;color:var(--ink);font:300 15px/1.65 "DM Sans",system-ui,sans-serif}
 body::before{content:"";position:fixed;inset:0;background:var(--kiss) center/cover;filter:grayscale(1) blur(16px) brightness(.5);transform:scale(1.15);z-index:-1}
 .card{max-width:440px;margin:18px auto;background:var(--cream);border-radius:28px;box-shadow:0 20px 60px #0008}
 .serif{font-family:"Cormorant Garamond",Georgia,serif}
-.hero{position:relative;aspect-ratio:1717/2558;overflow:hidden;border-radius:28px 28px 0 0;background:var(--hero) center/100% 100% no-repeat;color:#1e2a20;text-align:center;padding:44px 20px 0}
+.hero{position:relative;aspect-ratio:1717/2558;overflow:hidden;border-radius:28px 28px 0 0;background:#d5dee6;color:#1e2a20;text-align:center;padding:calc(44px + env(safe-area-inset-top,0px)) 20px 0}
 .hero .k{font-size:11px;letter-spacing:.26em;opacity:.9}
 .hero h1{font:italic 300 clamp(30px,10.5vw,52px)/1.1 "Cormorant Garamond",Georgia,serif;margin:10px 0 6px;text-wrap:balance}
 .hero h1 span{font-size:.7em;opacity:.85;padding:0 2px}
@@ -105,7 +105,7 @@ fieldset input{width:auto}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
 .js .rv.in{opacity:1;transform:none}
 .rose{position:absolute;pointer-events:none;z-index:2;aspect-ratio:1;background:var(--rose) center/contain no-repeat}
-.end{position:relative;background:radial-gradient(ellipse at 50% 0%,#2a3b2a,#111a14 72%);color:var(--cream);text-align:center;padding:70px 28px 36px;border-radius:0 0 28px 28px;overflow:hidden}
+.end{position:relative;background:radial-gradient(ellipse at 50% 0%,#2a3b2a,#111a14 72%);color:var(--cream);text-align:center;padding:70px 28px calc(110px + env(safe-area-inset-bottom,0px));border-radius:0 0 28px 28px;overflow:hidden}
 .end .rings{width:120px;height:76px;margin:0 auto 4px;background:var(--rings) center/contain no-repeat}
 .end .gold{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c8b27a}
 .end h2{font:italic 300 clamp(34px,10vw,44px)/1.1 "Cormorant Garamond",serif;margin:10px 0 6px}
@@ -133,7 +133,9 @@ fieldset input{width:auto}
 .lnk{background:none;border:0;color:var(--sage);font:400 13px "DM Sans",sans-serif;text-decoration:underline;padding:12px 0 6px;cursor:pointer}
 .hint{font-size:14px;color:var(--muted);margin-top:14px}
 @media (min-width:700px){.card{max-width:480px}.count b{font-size:44px}}
-@media (min-width:1200px){.card{max-width:520px;margin:32px auto}}
+@media (min-width:700px){.card{margin:18px auto 92px}}
+@media (min-width:1200px){.card{max-width:520px;margin:32px auto 92px}}
+@media (max-width:699px){.card{margin:0 auto;border-radius:0;box-shadow:none}.hero{border-radius:0}.end{border-radius:0}}
 @media (max-width:340px){.sec{padding-left:22px;padding-right:22px}.sec h2{font-size:27px}.mini div{min-width:50px;padding:0 6px}.mini b{font-size:24px}.btn{padding:12px 26px}.prog,.pal{padding-left:22px;padding-right:22px}}
 .mus{position:fixed;left:calc(12px + env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;align-items:center;gap:12px;padding:6px 18px 6px 6px;border-radius:40px;background:#f3eee6ee;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #8a867266;box-shadow:0 10px 30px #0009;color:var(--ink);cursor:pointer;font:inherit;max-width:calc(100vw - 24px);text-align:left}
 .mus .pp{position:relative;flex:none;width:42px;height:42px;border-radius:50%;background:var(--sage);display:grid;place-items:center}
@@ -150,7 +152,6 @@ fieldset input{width:auto}
 @keyframes eq{0%,100%{height:4px}50%{height:17px}}
 @keyframes ring{0%{transform:scale(.9);opacity:.8}100%{transform:scale(1.35);opacity:0}}
 @media (prefers-reduced-motion:reduce){.mus.wait .pp::after,.mus.on .eq i{animation:none}.mus.on .eq i{height:12px}}
-body{padding-bottom:78px}
 .gate{display:none}
 .js .gate{display:flex;position:fixed;inset:0;z-index:100;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:calc(24px + env(safe-area-inset-top,0px)) 24px calc(24px + env(safe-area-inset-bottom,0px));color:var(--cream);background:radial-gradient(ellipse at 50% 0%,#2a3b2a,#0e150f 75%);transition:opacity .9s ease,visibility .9s}
 .gate.out{opacity:0;visibility:hidden;pointer-events:none}
@@ -189,6 +190,46 @@ body{padding-bottom:78px}
 .m5{font:400 max(8px,2.2cqw)/1.2 "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase}
 .m6{font:italic 500 max(17px,6.2cqw)/1.1 "Cormorant Garamond",serif;margin:.6cqw 0;white-space:nowrap}
 .m7{font:italic 400 max(8px,2.2cqw)/1.2 "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5d6548}
+.hdots{display:flex;justify-content:center;gap:2px;padding-top:6px}
+.hdots button{position:relative;width:24px;height:24px;border:0;background:none;padding:0;cursor:pointer}
+.hdots button::after{content:"";position:absolute;left:8px;top:8px;width:8px;height:8px;border-radius:50%;background:#8a867299;transition:background .3s,transform .3s}
+.hdots button[aria-current="true"]::after{background:#5d6548;transform:scale(1.25)}
+.pw{position:relative;display:block}
+.pw input{padding-right:52px}
+.eye{position:absolute;right:3px;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;background:none;color:#46503a;cursor:pointer;display:grid;place-items:center;padding:0}
+.eye svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;grid-area:1/1}
+.eye .off{display:none}
+.eye[aria-pressed="true"] .on{display:none}
+.eye[aria-pressed="true"] .off{display:block}
+.lay{position:absolute;inset:0;isolation:isolate;z-index:0}
+.hs{position:absolute;inset:0;opacity:0;transition:opacity 2.4s ease-in-out;background-repeat:no-repeat;background-position:center}
+.hs.on{opacity:1}
+.hs1{background-image:var(--hero);background-size:100% 100%}
+.hs2{background-image:var(--h2);background-size:100% 100%}
+.hs3{container-type:inline-size;background-image:var(--h7);background-size:100% 100%}
+.hs3 .gr{position:absolute;left:0;right:0;top:98cqw;bottom:0;background:linear-gradient(180deg,#0a132000,#0a1320b0 36%,#1d130ad6 100%)}
+.hs3 .sv-t{position:absolute;left:0;right:0;top:104cqw;text-align:center;color:#fff;font:500 8.4cqw/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.04em;white-space:nowrap}
+.hs3 .sv-t i{font-weight:500;font-size:7.4cqw;color:#f0a81c;margin:0 1.4cqw}
+.hs3 .sv-l{position:absolute;left:13cqw;right:19cqw;top:114.4cqw;height:1px;background:#ffffff70}
+.hs3 .sv-g{position:absolute;left:13cqw;right:19cqw;top:116cqw;display:grid;grid-template-columns:repeat(7,1fr);row-gap:.3cqw;align-items:center;text-align:center;color:#fff;font:500 3.1cqw/1.1 "Cormorant Garamond",Georgia,serif}
+.hs3 .sv-g .h{font-size:2.2cqw;opacity:.85}
+.hs3 .sv-g .m{grid-column:span 4;text-align:left;color:#f0a81c;font-size:5.2cqw;line-height:1;font-style:normal;font-weight:500}
+.hs3 .sv-g .d{display:block;margin:-.5cqw auto;background:#d9c28f;color:#2b2112;border-radius:50%;width:4.4cqw;height:4.4cqw;line-height:4.4cqw;font-weight:600}
+.hs3 .sv-a{position:absolute;left:6cqw;right:24cqw;bottom:3.2cqw;display:flex;gap:4cqw;color:#fff;font:400 2.2cqw/1.3 "Cormorant Garamond",Georgia,serif}
+.hs3 .sv-a small{display:block;font:500 1.7cqw/1.35 "DM Sans",sans-serif;letter-spacing:.05em;text-transform:uppercase}
+.hs3 .sv-q{position:absolute;right:5cqw;bottom:2.6cqw;width:13cqw;height:13cqw;background:#fff var(--qr) center/100% no-repeat;border-radius:1cqw}
+.hero .k,.hero h1,.hero .dt{position:relative;z-index:2;transition:opacity 1.4s ease}
+.hero.tear::after{z-index:3}
+@media (prefers-reduced-motion:reduce){.hs,.hero .k,.hero h1,.hero .dt{transition:none}}
+.xt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.xc{background:#fffdf8;border-radius:14px;padding:12px 6px;text-align:center}
+.xc b{display:block;font:500 30px/1 "Cormorant Garamond",serif;color:var(--ink)}
+.xc small{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.25}
+.xr{background:#fffdf8;border-radius:12px;padding:10px 14px;margin-top:8px}
+.xd{font-size:13px;color:var(--ink);text-transform:capitalize}
+.xb{height:6px;background:#e4e8ea;border-radius:4px;margin:6px 0 4px;overflow:hidden}
+.xb i{display:block;height:100%;background:var(--sage);border-radius:4px}
+.xn{font-size:12px;color:var(--muted)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -216,12 +257,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 <main class="card">
   <header class="hero tear">
+    <div class="lay" aria-hidden="true">
+      <div class="hs hs1 on"></div>
+      <div class="hs hs2"></div>
+      <div class="hs hs3">
+        <div class="gr"></div>
+        <div class="sv-t">SAVE<i>the</i>DATE</div>
+        <div class="sv-l"></div>
+        <div class="sv-g"><span class="h">L</span><span class="h">M</span><span class="h">M</span><span class="h">J</span><span class="h">V</span><span class="h">S</span><span class="h">D</span><i class="m">Janvier</i><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><b class="d">7</b><b class="d">8</b><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
+        <div class="sv-a"><div><small>Paroisse Notre-Dame de Guadalupe</small>Route Kipopo, Golf Tshamalale</div><div><small>LC Jardin du Bonheur</small>Av. Rubi n°33C, Golf Météo</div></div>
+        <div class="sv-q" role="img" aria-label="QR code du site"></div>
+      </div>
+    </div>
     <div class="k">NOUS NOUS MARIONS</div>
     <h1>Salomon <span>&amp;</span> Immaculée</h1>
     <div class="dt">07 &amp; 08 . 01 . 2027</div>
   </header>
+  <div class="hdots" role="group" aria-label="Choisir la photo">
+    <button type="button" aria-label="Photo 1" aria-current="true"></button>
+    <button type="button" aria-label="Photo 2" aria-current="false"></button>
+    <button type="button" aria-label="Photo 3, Save the Date" aria-current="false"></button>
+  </div>
 
-  <div class="lab" style="text-align:center;padding-top:26px">Le grand jour dans</div>
+  <div class="lab" style="text-align:center;padding-top:4px">Le grand jour dans</div>
   <div class="count" role="timer" aria-label="Compte à rebours jusqu’au mariage civil">
     <div><b id="cd">–</b><small>Jours</small></div>
     <div><b id="ch">–</b><small>Heures</small></div>
@@ -344,8 +402,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     <div class="espace">
       <button class="lnk" id="mopen" type="button">Espace des mariés</button>
       <div id="mbox" hidden>
-        <label>Code des mariés<input id="mnom" type="password" inputmode="numeric" autocomplete="off"></label>
-        <button class="btn" id="mgo" type="button" style="justify-self:center;margin-top:2px">Lire les vœux</button>
+        <label>Code des mariés<span class="pw"><input id="mnom" type="password" inputmode="numeric" autocomplete="off"><button type="button" class="eye" id="eye" aria-label="Afficher le code" aria-pressed="false"><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg></button></span></label>
+        <button class="btn" id="mgo" type="button" style="justify-self:center;margin-top:2px">Valider</button>
         <div id="mst" role="status" class="note" style="margin:0;text-align:center"></div>
         <div id="mlist"></div>
       </div>
@@ -430,18 +488,38 @@ var au=document.getElementById('aud'),mus=document.getElementById('mus'),mlab=do
   document.getElementById('again').addEventListener('click',function(){vok.style.display='none';vf.classList.add('open')});
   var mbox=document.getElementById('mbox'),mst=document.getElementById('mst'),mlist=document.getElementById('mlist');
   document.getElementById('mopen').addEventListener('click',function(){mbox.hidden=!mbox.hidden;if(!mbox.hidden)document.getElementById('mnom').focus()});
-  function lire(){var cd=document.getElementById('mnom').value.trim();mlist.textContent='';
-    if(!cd){mst.textContent='Entrez le code des mariés pour lire les vœux.';return}
-    if(!VOEUX_ON){mst.textContent='Le livre d’or n’est pas encore ouvert. Les vœux apparaîtront ici dès son ouverture.';return}
+  function showStats(d){mst.textContent='Fréquentation du site';
+    var t=el('div','xt');[['Visiteurs',d.total_visiteurs],['Visites',d.total_visites],['Invitations ouvertes',d.invitations_ouvertes]].forEach(function(a){var c=el('div','xc');c.appendChild(el('b','',String(a[1]||0)));c.appendChild(el('small','',a[0]));t.appendChild(c)});mlist.appendChild(t);
+    var J=d.jours||[],mx=1;J.forEach(function(r){if(r.visiteurs>mx)mx=r.visiteurs});
+    J.forEach(function(r){var row=el('div','xr'),dt=new Date(r.jour+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'short',day:'2-digit',month:'2-digit',year:'numeric'});row.appendChild(el('div','xd',dt));var bar=el('div','xb'),f=el('i');f.style.width=Math.max(4,Math.round(100*r.visiteurs/mx))+'%';bar.appendChild(f);row.appendChild(bar);row.appendChild(el('div','xn',r.visiteurs+(r.visiteurs>1?' visiteurs':' visiteur')+' · '+r.visites+(r.visites>1?' visites':' visite')));mlist.appendChild(row)});
+    if(!J.length)mst.textContent='Aucune visite enregistrée pour le moment.'}
+  function lire(){var n=document.getElementById('mnom').value.trim();mlist.textContent='';
+    if(!n){mst.textContent='Entrez votre code pour continuer.';return}
+    if(!VOEUX_ON){mst.textContent='L’espace n’est pas encore ouvert. Il fonctionnera dès la mise en ligne définitive.';return}
     mst.textContent='Chargement…';
-    fetch(SUPA_URL+'/rest/v1/rpc/lire_voeux_code',{method:'POST',headers:sbH(),body:JSON.stringify({p_code:cd})}).then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})}).then(function(x){
+    fetch(SUPA_URL+'/rest/v1/rpc/lire_espace',{method:'POST',headers:sbH(),body:JSON.stringify({p_code:n})}).then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})}).then(function(x){
       if(!x.ok){mst.textContent=(x.d&&x.d.message==='code_incorrect')?'Code incorrect.':'Lecture impossible pour le moment. Réessayez.';return}
-      var L=Array.isArray(x.d)?x.d:[];mst.textContent=L.length?L.length+(L.length>1?' vœux reçus':' vœu reçu'):'Aucun vœu pour le moment.';
-      L.forEach(function(v){var c=el('div','vx'),dt=new Date(v.created_at),d=isNaN(dt.getTime())?'':dt.toLocaleString('fr-FR',{timeZone:'Africa/Lubumbashi',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});c.appendChild(el('small','',d));c.appendChild(el('b','',v.nom||''));c.appendChild(el('p','',v.message||''));mlist.appendChild(c)})
+      try{localStorage.setItem('visSkip','1')}catch(e){}
+      var d=x.d||{};if(d.mode==='stats'){showStats(d);return}
+      var L=Array.isArray(d.voeux)?d.voeux:[];mst.textContent=L.length?L.length+(L.length>1?' vœux reçus':' vœu reçu'):'Aucun vœu pour le moment.';
+      L.forEach(function(v){var c=el('div','vx'),t=new Date(v.created_at),dd=isNaN(t)?'':t.toLocaleString('fr-FR',{timeZone:'Africa/Lubumbashi',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});if(dd)c.appendChild(el('small','',dd));c.appendChild(el('b','',String(v.nom||'')));c.appendChild(el('p','',String(v.message||'')));mlist.appendChild(c)})
     }).catch(function(){mst.textContent='Lecture impossible pour le moment. Réessayez.'})}
+  function logVisit(){if(!VOEUX_ON)return;try{if(localStorage.getItem('visSkip'))return}catch(e){}
+    var vid;try{vid=localStorage.getItem('vid')}catch(e){}
+    if(!vid){vid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():('v'+Date.now().toString(36)+Math.random().toString(36).slice(2,10));try{localStorage.setItem('vid',vid)}catch(e){}}
+    var inv=(location.hash||'').slice(1);inv=byCode[inv]?inv:null;var key=new Date().toISOString().slice(0,10)+'|'+(inv||'');
+    try{if(localStorage.getItem('visKey')===key)return;localStorage.setItem('visKey',key)}catch(e){}
+    fetch(SUPA_URL+'/rest/v1/visites',{method:'POST',headers:Object.assign(sbH(),{Prefer:'return=minimal'}),body:JSON.stringify({visiteur:vid,invite:inv}),keepalive:true}).catch(function(){})}
+  document.getElementById('eye').addEventListener('click',function(){var i=document.getElementById('mnom'),v=i.type==='password';i.type=v?'text':'password';this.setAttribute('aria-pressed',v?'true':'false');this.setAttribute('aria-label',v?'Masquer le code':'Afficher le code');i.focus()});
+  var hero=document.querySelector('.hero'),HERO_DELAY=10000,hi=0,ht,hz=1,hl=document.querySelectorAll('.hs'),hdots=document.querySelectorAll('.hdots button');
+  function hgo(i){if(i!==hi||!hl[i].classList.contains('on')){hz++;hl[i].style.zIndex=hz;hl[i].classList.add('on');hl.forEach(function(l,k){if(k!==i)setTimeout(function(){if(hi!==k)l.classList.remove('on')},2600)})}hi=i;hdots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false')})}
+  function hplay(){clearInterval(ht);if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))ht=setInterval(function(){hgo((hi+1)%3)},HERO_DELAY)}
+  hdots.forEach(function(d,k){d.addEventListener('click',function(){hgo(k);hplay()})});
+  document.addEventListener('visibilitychange',function(){if(document.hidden)clearInterval(ht);else hplay()});
+  hl[0].style.zIndex=1;hgo(0);hplay();
   document.getElementById('mgo').addEventListener('click',lire);
   document.getElementById('mnom').addEventListener('keydown',function(e){if(e.key==='Enter')lire()});
-var D={"t":[["Barcelone","Famille du mari"],["Juventus","Famille du mari"],["AC Milan","Famille du mari"],["Atletico Madrid","Famille du mari"],["Marseille","Famille du mari"],["Arsenal","Famille du mari"],["Sevilla","Famille du mari"],["Leverkusen","Famille du mari"],["Manchester United","Famille du mari"],["Tottenham","Famille du mari"],["Benfica","Famille du mari"],["Atalanta","Famille du mari"],["Porto","Famille du mari"],["Real Madrid","Belle famille"],["Bayern Munich","Belle famille"],["Roma","Belle famille"],["Villarreal","Belle famille"],["Manchester City","Belle famille"],["Liverpool","Belle famille"],["Paris Saint-Germain","Belle famille"],["Dortmund","Belle famille"],["Inter Milan","Belle famille"],["Chelsea","Belle famille"]],"g":[["Couple Seya Pierre",0,"inv-barcelone-1"],["Couple Alex Seya",0,"inv-barcelone-2"],["Couple Jacquie Mwamba",0,"inv-barcelone-3"],["Couple Oncle Patrick",0,"inv-barcelone-4"],["Couple Cecil",0,"inv-barcelone-5"],["Tantine Charlotte et Salva",0,"inv-barcelone-6"],["Couple Gael",1,"inv-juventus-1"],["Couple Marcel",1,"inv-juventus-2"],["Couple Alidor Mulunda",1,"inv-juventus-3"],["Couple Kely",1,"inv-juventus-4"],["Couple Willy Tshilay",1,"inv-juventus-5"],["Couple Arsene",1,"inv-juventus-6"],["Couple Jeancy",2,"inv-ac-milan-1"],["Couple Bourgeois",2,"inv-ac-milan-2"],["Couple La Rose",2,"inv-ac-milan-3"],["Couple Picoly",2,"inv-ac-milan-4"],["Ir Christian et Ir Ken",2,"inv-ac-milan-5"],["Couple Midjo",2,"inv-ac-milan-6"],["Couple Joel",3,"inv-atletico-madrid-1"],["Couple Papy",3,"inv-atletico-madrid-2"],["Couple Clovis",3,"inv-atletico-madrid-3"],["Couple Master Vincent",3,"inv-atletico-madrid-4"],["Couple Pascal",3,"inv-atletico-madrid-5"],["Couple Aloise",3,"inv-atletico-madrid-6"],["Hadassa et Divine",4,"inv-marseille-1"],["Hatie et Judith",4,"inv-marseille-2"],["Mbuyi Jeanne et Ma Mwadi",4,"inv-marseille-3"],["Manix et John",4,"inv-marseille-4"],["Silence et Manassé",4,"inv-marseille-5"],["Sarah et Bukasa",4,"inv-marseille-6"],["Couple Bonheur",5,"inv-arsenal-1"],["Couple Stéphane",5,"inv-arsenal-2"],["Maya et Joyce",5,"inv-arsenal-3"],["Couple Claude",5,"inv-arsenal-4"],["Couple Darius",5,"inv-arsenal-5"],["Jacqueline et Esther",5,"inv-arsenal-6"],["Patrick et Mike",6,"inv-sevilla-1"],["Junior et Mandela",6,"inv-sevilla-2"],["Couple Fabrice",6,"inv-sevilla-3"],["Couple Moïse",6,"inv-sevilla-4"],["Couple Dimercia",6,"inv-sevilla-5"],["Couple Zizou",6,"inv-sevilla-6"],["Couple Gaella",7,"inv-leverkusen-1"],["Couple Charonne",7,"inv-leverkusen-2"],["Couple Eliane",7,"inv-leverkusen-3"],["Couple Gracia",7,"inv-leverkusen-4"],["Fils et Deograce",7,"inv-leverkusen-5"],["Elie et Carmel",7,"inv-leverkusen-6"],["Godelive et Jolie",7,"inv-leverkusen-7"],["Nadia et Dastanio",8,"inv-manchester-united-1"],["Scola et Binti",8,"inv-manchester-united-2"],["Ben et Jonathan",8,"inv-manchester-united-3"],["Sylva et Mathieu",8,"inv-manchester-united-4"],["Couple Dauphin",8,"inv-manchester-united-5"],["Ajud et Stopila",8,"inv-manchester-united-6"],["Julda et Gauthier",9,"inv-tottenham-1"],["Couple Manny",9,"inv-tottenham-2"],["Kevine et Samy",9,"inv-tottenham-3"],["Pk et Louvain",9,"inv-tottenham-4"],["Couple King",9,"inv-tottenham-5"],["Anicet et BBC",9,"inv-tottenham-6"],["Bibiche et Carole",10,"inv-benfica-1"],["Miriam et Mbombo",10,"inv-benfica-2"],["Couple Elias",10,"inv-benfica-3"],["Couple Thiery",10,"inv-benfica-4"],["Couple Tantine",10,"inv-benfica-5"],["Couple Leonel",10,"inv-benfica-6"],["Couple Baby",11,"inv-atalanta-1"],["Couple José",11,"inv-atalanta-2"],["Thora et Dorcas",11,"inv-atalanta-3"],["Couple Laurette",11,"inv-atalanta-4"],["Jacque et Esther",11,"inv-atalanta-5"],["Couple Mbanza",11,"inv-atalanta-6"],["Couple Muziada",12,"inv-porto-1"],["Couple Jérôme",12,"inv-porto-2"],["Couple Djuli",12,"inv-porto-3"],["Couple Martin",12,"inv-porto-4"],["Couple Maman Lenge",12,"inv-porto-5"],["Couple Papa Prospère",12,"inv-porto-6"],["Couple Kabulo",12,"inv-porto-7"],["Papa Roger",13,"inv-real-madrid-1"],["Couple Papa Abraham",13,"inv-real-madrid-2"],["Couple Bienvenue",13,"inv-real-madrid-3"],["Jonathan",13,"inv-real-madrid-4"],["Couple Katanga",13,"inv-real-madrid-5"],["Couple Papa Félix",13,"inv-real-madrid-6"],["Eliel",13,"inv-real-madrid-7"],["William",13,"inv-real-madrid-8"],["Couple Erick Ndala",14,"inv-bayern-munich-1"],["Couple Castro",14,"inv-bayern-munich-2"],["Couple Annice Cassar",14,"inv-bayern-munich-3"],["Couple Léo",14,"inv-bayern-munich-4"],["Couple Jimmy Baruani",14,"inv-bayern-munich-5"],["Paola",14,"inv-bayern-munich-6"],["Evan et Ethan",14,"inv-bayern-munich-7"],["Couple Papa Ndala",15,"inv-roma-1"],["Couple Henry Kimbulu",15,"inv-roma-2"],["Couple Lina",15,"inv-roma-3"],["Hugue",15,"inv-roma-4"],["Jacquie Ndala",15,"inv-roma-5"],["Couple Linda",16,"inv-villarreal-1"],["Joyce",16,"inv-villarreal-2"],["Sagesse Omari",16,"inv-villarreal-3"],["Bryana",16,"inv-villarreal-4"],["Jael et Rebecca",16,"inv-villarreal-5"],["Julia et Tegra",16,"inv-villarreal-6"],["Sarah",16,"inv-villarreal-7"],["Prunel et Tania",16,"inv-villarreal-8"],["Couple Jean Pierre",17,"inv-manchester-city-1"],["Couple Mudanga",17,"inv-manchester-city-2"],["Couple Jean Paul",17,"inv-manchester-city-3"],["Couple Audrey",17,"inv-manchester-city-4"],["Couple Mambo Tahilor",17,"inv-manchester-city-5"],["Couple Joséphine",17,"inv-manchester-city-6"],["Couple Blaisse Lutumba",18,"inv-liverpool-1"],["Couple Papy Kongolo",18,"inv-liverpool-2"],["Lauren Lutumba",18,"inv-liverpool-3"],["Daniel Kafuku",18,"inv-liverpool-4"],["Couple Ezekiel Lutumba",18,"inv-liverpool-5"],["Sam Mukokole",18,"inv-liverpool-6"],["Couple Simon Kambi",19,"inv-paris-saint-germain-1"],["Couple Bienvenue Mbaya",19,"inv-paris-saint-germain-2"],["Couple Ya John",19,"inv-paris-saint-germain-3"],["Couple Yoshua Makabel",19,"inv-paris-saint-germain-4"],["Couple Christian Muleka",19,"inv-paris-saint-germain-5"],["Couple François",19,"inv-paris-saint-germain-6"],["Couple Jack Ilunga",20,"inv-dortmund-1"],["Couple Delly Banza",20,"inv-dortmund-2"],["Couple Jean Kiyanga",20,"inv-dortmund-3"],["Couple Mave",20,"inv-dortmund-4"],["Couple Sandra",20,"inv-dortmund-5"],["Couple Shwon",20,"inv-dortmund-6"],["Couple Kayembe Didier",21,"inv-inter-milan-1"],["Couple Ramzani Yav",21,"inv-inter-milan-2"],["Couple Baba Malaba",21,"inv-inter-milan-3"],["Couple Michel Madika",21,"inv-inter-milan-4"],["Couple Florence",21,"inv-inter-milan-5"],["Couple Dorcas Ndjeka",21,"inv-inter-milan-6"],["Couple Kalu Grégoire",22,"inv-chelsea-1"],["Couple Makolovera Joufflu",22,"inv-chelsea-2"],["Couple Yav Grâce",22,"inv-chelsea-3"],["Couple Chola Dan",22,"inv-chelsea-4"],["Couple Senbwe Frank",22,"inv-chelsea-5"],["Couple Lembe Michel",22,"inv-chelsea-6"]]};
+var D={"t":[["Barcelone","Famille du mari"],["Juventus","Famille du mari"],["AC Milan","Famille du mari"],["Atletico Madrid","Famille du mari"],["Marseille","Famille du mari"],["Arsenal","Famille du mari"],["Sevilla","Famille du mari"],["Leverkusen","Famille du mari"],["Manchester United","Famille du mari"],["Tottenham","Famille du mari"],["Benfica","Famille du mari"],["Atalanta","Famille du mari"],["Porto","Famille du mari"],["Real Madrid","Belle famille"],["Bayern Munich","Belle famille"],["Roma","Belle famille"],["Villarreal","Belle famille"],["Manchester City","Belle famille"],["Liverpool","Belle famille"],["Paris Saint-Germain","Belle famille"],["Dortmund","Belle famille"],["Inter Milan","Belle famille"],["Chelsea","Belle famille"]],"g":[["Couple Seya Pierre",0,"inv-barcelone-1"],["Couple Alex Seya",0,"inv-barcelone-2"],["Couple Jacquie Mwamba",0,"inv-barcelone-3"],["Couple Oncle Patrick",0,"inv-barcelone-4"],["Couple Cécile",0,"inv-barcelone-5"],["Tantine Charlotte et Salva",0,"inv-barcelone-6"],["Couple Gael",1,"inv-juventus-1"],["Couple Marcel",1,"inv-juventus-2"],["Couple Alidor Mulunda",1,"inv-juventus-3"],["Couple Kely",1,"inv-juventus-4"],["Couple Willy Tshilay",1,"inv-juventus-5"],["Couple Arsene",1,"inv-juventus-6"],["Couple Jeancy",2,"inv-ac-milan-1"],["Couple Bourgeois",2,"inv-ac-milan-2"],["Couple La Rose",2,"inv-ac-milan-3"],["Couple Picoly",2,"inv-ac-milan-4"],["Ir Christian et Ir Ken",2,"inv-ac-milan-5"],["Couple Midjo",2,"inv-ac-milan-6"],["Couple Joel",3,"inv-atletico-madrid-1"],["Couple Papy",3,"inv-atletico-madrid-2"],["Couple Clovis",3,"inv-atletico-madrid-3"],["Couple Master Vincent",3,"inv-atletico-madrid-4"],["Couple Pascal",3,"inv-atletico-madrid-5"],["Couple Aloise",3,"inv-atletico-madrid-6"],["Hadassa et Divine",4,"inv-marseille-1"],["Hatie et Judith",4,"inv-marseille-2"],["Mbuyi Jeanne et Ma Mwadi",4,"inv-marseille-3"],["Manix et John",4,"inv-marseille-4"],["Couple Paty",4,"inv-marseille-5"],["Sarah et Bukasa",4,"inv-marseille-6"],["Couple Bonheur",5,"inv-arsenal-1"],["Couple Stéphane",5,"inv-arsenal-2"],["Maya et Joyce",5,"inv-arsenal-3"],["Couple Claude",5,"inv-arsenal-4"],["Couple Darius",5,"inv-arsenal-5"],["Jacqueline et Esther",5,"inv-arsenal-6"],["Couple Robert",5,"inv-arsenal-7"],["Patrick et Mike",6,"inv-sevilla-1"],["Junior et Mandela",6,"inv-sevilla-2"],["Couple Fabrice Légende",6,"inv-sevilla-3"],["Couple Moïse",6,"inv-sevilla-4"],["Couple Dimercia",6,"inv-sevilla-5"],["Couple Zizou",6,"inv-sevilla-6"],["Couple Gaella",7,"inv-leverkusen-1"],["Couple Charonne",7,"inv-leverkusen-2"],["Couple Anthony Irung",7,"inv-leverkusen-3"],["Couple Gracia",7,"inv-leverkusen-4"],["Fils et Deograce",7,"inv-leverkusen-5"],["Elie et Carmel",7,"inv-leverkusen-6"],["Godelive et Jolie",7,"inv-leverkusen-7"],["Nadia et Dastanio",8,"inv-manchester-united-1"],["Scola et Binti",8,"inv-manchester-united-2"],["Ben et Jonathan",8,"inv-manchester-united-3"],["Sylva et Mathieu",8,"inv-manchester-united-4"],["Couple Dauphin",8,"inv-manchester-united-5"],["Ajud et Stopila",8,"inv-manchester-united-6"],["Julda et Gauthier",9,"inv-tottenham-1"],["Couple Manny",9,"inv-tottenham-2"],["Kevine et Samy",9,"inv-tottenham-3"],["Pk et Louvain",9,"inv-tottenham-4"],["Couple King",9,"inv-tottenham-5"],["Anicet et BBC",9,"inv-tottenham-6"],["Bibiche et Carole",10,"inv-benfica-1"],["Miriam et Mbombo",10,"inv-benfica-2"],["Couple Yves Ilunga",10,"inv-benfica-3"],["Couple Thiery",10,"inv-benfica-4"],["Couple Tantine",10,"inv-benfica-5"],["Couple Ignace",10,"inv-benfica-6"],["Couple Baby",11,"inv-atalanta-1"],["Couple José",11,"inv-atalanta-2"],["Thora et Dorcas",11,"inv-atalanta-3"],["Couple Laurette",11,"inv-atalanta-4"],["Jacque et Esther",11,"inv-atalanta-5"],["Couple Mbanza",11,"inv-atalanta-6"],["Couple Muziada",12,"inv-porto-1"],["Couple Jérôme",12,"inv-porto-2"],["Couple Djuli",12,"inv-porto-3"],["Couple Martin",12,"inv-porto-4"],["Couple Maman Lenge",12,"inv-porto-5"],["Couple Papa Prospère",12,"inv-porto-6"],["Couple Maman Miriam",12,"inv-porto-7"],["Papa Roger",13,"inv-real-madrid-1"],["Couple Papa Abraham",13,"inv-real-madrid-2"],["Couple Bienvenue",13,"inv-real-madrid-3"],["Jonathan",13,"inv-real-madrid-4"],["Couple Katanga",13,"inv-real-madrid-5"],["Couple Papa Félix",13,"inv-real-madrid-6"],["Eliel",13,"inv-real-madrid-7"],["William",13,"inv-real-madrid-8"],["Couple Erick Ndala",14,"inv-bayern-munich-1"],["Couple Castro",14,"inv-bayern-munich-2"],["Couple Annice Cassar",14,"inv-bayern-munich-3"],["Couple Léo",14,"inv-bayern-munich-4"],["Couple Jimmy Baruani",14,"inv-bayern-munich-5"],["Paola",14,"inv-bayern-munich-6"],["Evan et Ethan",14,"inv-bayern-munich-7"],["Couple Papa Ndala",15,"inv-roma-1"],["Couple Henry Kimbulu",15,"inv-roma-2"],["Couple Lina",15,"inv-roma-3"],["Hugue",15,"inv-roma-4"],["Jacquie Ndala",15,"inv-roma-5"],["Couple Sarah Tshiyoyo",15,"inv-roma-6"],["Couple Linda",16,"inv-villarreal-1"],["Joyce",16,"inv-villarreal-2"],["Sagesse Omari",16,"inv-villarreal-3"],["Bryana",16,"inv-villarreal-4"],["Jael et Rebecca",16,"inv-villarreal-5"],["Julia et Tegra",16,"inv-villarreal-6"],["Sarah",16,"inv-villarreal-7"],["Prunel et Tania",16,"inv-villarreal-8"],["Couple Jean Pierre",17,"inv-manchester-city-1"],["Couple Mudanga",17,"inv-manchester-city-2"],["Couple Jean Paul",17,"inv-manchester-city-3"],["Couple Audrey",17,"inv-manchester-city-4"],["Couple Mambo Tahilor",17,"inv-manchester-city-5"],["Couple Joséphine",17,"inv-manchester-city-6"],["Couple Blaisse Lutumba",18,"inv-liverpool-1"],["Couple Papy Kongolo",18,"inv-liverpool-2"],["Lauren Lutumba",18,"inv-liverpool-3"],["Daniel Kafuku",18,"inv-liverpool-4"],["Couple Ezekiel Lutumba",18,"inv-liverpool-5"],["Sam Mukokole",18,"inv-liverpool-6"],["Couple Simon Kambi",19,"inv-paris-saint-germain-1"],["Couple Bienvenue Mbaya",19,"inv-paris-saint-germain-2"],["Couple Ya John",19,"inv-paris-saint-germain-3"],["Couple Yoshua Makabel",19,"inv-paris-saint-germain-4"],["Couple Christian Muleka",19,"inv-paris-saint-germain-5"],["Couple François",19,"inv-paris-saint-germain-6"],["Couple Jack Ilunga",20,"inv-dortmund-1"],["Couple Delly Banza",20,"inv-dortmund-2"],["Couple Jean Kiyanga",20,"inv-dortmund-3"],["Couple Mave",20,"inv-dortmund-4"],["Couple Sandra",20,"inv-dortmund-5"],["Couple Shwon",20,"inv-dortmund-6"],["Couple Kayembe Didier",21,"inv-inter-milan-1"],["Couple Ramzani Yav",21,"inv-inter-milan-2"],["Couple Baba Malaba",21,"inv-inter-milan-3"],["Couple Michel Madika",21,"inv-inter-milan-4"],["Couple Florence",21,"inv-inter-milan-5"],["Couple Dorcas Ndjeka",21,"inv-inter-milan-6"],["Couple Kalu Grégoire",22,"inv-chelsea-1"],["Couple Makolovera Joufflu",22,"inv-chelsea-2"],["Couple Yav Grâce",22,"inv-chelsea-3"],["Couple Chola Dan",22,"inv-chelsea-4"],["Couple Senbwe Frank",22,"inv-chelsea-5"],["Couple Lembe Michel",22,"inv-chelsea-6"]]};
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
   var EV={civil:Date.UTC(2027,0,7,10,0,0),soiree:Date.UTC(2027,0,8,17,0,0),religieux:Date.UTC(2027,0,8,11,30,0)};
   var minis=document.querySelectorAll('.mini');
@@ -469,7 +547,7 @@ var D={"t":[["Barcelone","Famille du mari"],["Juventus","Famille du mari"],["AC 
     if(r.list.length>8)res.appendChild(el('p','hint','Plus de résultats : précisez votre recherche.'))}
   q.addEventListener('input',render);document.getElementById('go').addEventListener('click',render);q.addEventListener('keydown',function(e){if(e.key==='Enter')render()});
   var byCode={};D.g.forEach(function(g){byCode[g[2]]=g});
-  function route(){var h=location.hash.slice(1);if(byCode[h])showInvite(byCode[h],true)}
+  function route(){var h=location.hash.slice(1);if(byCode[h])showInvite(byCode[h],true);logVisit()}
   function fitT(){var t=document.getElementById('moiTable');if(!t||mine.hidden)return;t.style.fontSize='';var f=parseFloat(getComputedStyle(t).fontSize);while(t.scrollWidth>t.clientWidth+.5&&f>9){f-=.5;t.style.fontSize=f+'px'}}
   route();window.addEventListener('hashchange',route);window.addEventListener('resize',fitT);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitT);
 })();
